@@ -1,0 +1,4 @@
+# Stage 0 (baseline eval). Kaggle has torch/transformers/datasets preinstalled;
+# these two are the ones you actually need to add. Enable Internet in the notebook.
+vllm>=0.6.3
+math-verify>=0.5.0
